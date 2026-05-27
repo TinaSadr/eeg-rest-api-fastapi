@@ -41,3 +41,6 @@ Completed – University Project
 
 ## Author
 Tina Sadreddini
+
+## Project Explanation Video
+https://youtu.be/YuqiV7B4Pmk
